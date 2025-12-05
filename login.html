@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - AttendEase</title>
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="assets/css/shared/general.css">
+    <link rel="stylesheet" href="assets/css/pages/auth.css">
+
+    <!-- Firebase (v8) -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+    <!-- Config -->
+    <script src="assets/js/firebase-config.js"></script>
+
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <!-- Header -->
+        <div class="auth-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L20 7L12 12L4 7L12 2Z" stroke="white" stroke-width="2" />
+                        <path d="M4 17L12 22L20 17" stroke="white" stroke-width="2" />
+                        <path d="M4 12L12 17L20 12" stroke="white" stroke-width="2" />
+                    </svg>
+                </div>
+                <span class="logo-text">AttendEase</span>
+            </div>
+            <p class="auth-subtitle">Login to your account</p>
+        </div>
+
+        <!-- Card -->
+        <div class="auth-card">
+
+            <form id="loginForm" class="auth-form">
+
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input id="loginEmail" type="email" class="form-input noSvg" placeholder="Enter your email">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <input id="loginPassword" type="password" class="form-input noSvg" placeholder="Enter password">
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Login</button>
+
+            </form>
+
+        </div>
+
+        <p class="auth-footer-text">
+            Don’t have an account?
+            <a href="register.html" class="link-primary">Create one</a>
+        </p>
+
+    </div>
+
+    <script src="assets/js/login.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create New Session - AttendEase</title>
+
+    <link rel="stylesheet" href="assets/css/shared/general.css">
+    <!-- <link rel="stylesheet" href="assets/css/pages/dashboard.css"> -->
+    <link rel="stylesheet" href="assets/css/shared/simple-card.css">
+
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+    <script src="assets/js/firebase-config.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L20 7L12 12L4 7L12 2Z" stroke="white" stroke-width="2" />
+                        <path d="M4 17L12 22L20 17" stroke="white" stroke-width="2" />
+                        <path d="M4 12L12 17L20 12" stroke="white" stroke-width="2" />
+                    </svg>
+                </div>
+                <div class="logo-info">
+                    <span class="logo-text">AttendEase</span>
+                    <span class="user-role">Teacher</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="teacher-dashboard.html" class="nav-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="set-lecture.html" class="nav-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 11l19-9-9 19-2-8-8-2z"></path>
+                </svg>
+                <span>Set Lecture Location</span>
+            </a>
+
+            <a href="create-session.html" class="nav-item active">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 11l19-9-9 19-2-8-8-2z"></path>
+                </svg>
+                <span>Create Session</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="index.html" class="nav-item text-danger" id="logoutBtn">Logout</a>
+        </div>
+    </aside>
+
+    <!-- Navbar -->
+    <header class="top-bar">
+        <div class="welcome-section">
+            <h1 class="page-title">
+            </h1>
+            <p class="page-subtitle text">Create New Session</p>
+        </div>
+
+        <div class="top-bar-actions">
+            <div class="user-avatar user-avatar-teacher" id="teacherAvatarTop">
+                <span>TE</span>
+            </div>
+
+            <button id="menuToggle" class="icon-btn mobile-only">
+                <svg width="24" height="24" stroke="currentColor" fill="none" stroke-width="2">
+                    <path d="M3 6h18M3 12h18M3 18h18"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <div class="main-content">
+
+        <div class="center-card">
+            <h2>Create New Lecture Session</h2>
+            <p class="desc">Start a new lecture session and set its location.</p>
+
+            <button id="createSessionBtn" class="btn btn-primary">Create Session</button>
+
+            <div id="toastBox" class="toast hidden"></div>
+        </div>
+
+    </div>
+
+
+    <script src="assets/js/create-session.js"></script>
+
+</body>
+
+
+</html>

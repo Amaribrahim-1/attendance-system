@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - AttendEase</title>
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="assets/css/shared/general.css">
+    <link rel="stylesheet" href="assets/css/pages/auth.css">
+
+    <!-- Firebase (v8) -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+    <!-- Config -->
+    <script src="assets/js/firebase-config.js"></script>
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <!-- Header -->
+        <div class="auth-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L20 7L12 12L4 7L12 2Z" stroke="white" stroke-width="2" />
+                        <path d="M4 17L12 22L20 17" stroke="white" stroke-width="2" />
+                        <path d="M4 12L12 17L20 12" stroke="white" stroke-width="2" />
+                    </svg>
+                </div>
+                <span class="logo-text">AttendEase</span>
+            </div>
+            <p class="auth-subtitle">Create your new account</p>
+        </div>
+
+        <!-- Card -->
+        <div class="auth-card">
+
+            <!-- Role Switch -->
+            <div class="role-tabs">
+                <button id="studentTab" class="role-tab active">Student</button>
+                <button id="teacherTab" class="role-tab">Teacher</button>
+            </div>
+
+            <!-- FORM -->
+            <form id="registerForm" class="auth-form">
+
+                <!-- STUDENT FORM -->
+                <div id="studentForm" class="form-content">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input id="studentName" type="text" class="form-input noSvg" placeholder="Enter your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input id="studentEmail" type="email" class="form-input noSvg" placeholder="Enter email">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Class</label>
+                            <input id="studentClass" type="text" class="form-input noSvg" placeholder="Ex: CS-2">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Department</label>
+                            <input id="studentDepartment" type="text" class="form-input noSvg"
+                                placeholder="Ex: Computer Science">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input id="studentPassword" type="password" class="form-input noSvg"
+                            placeholder="Create password">
+                    </div>
+                </div>
+
+                <!-- TEACHER FORM -->
+                <div id="teacherForm" class="form-content hidden">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input id="teacherName" type="text" class="form-input noSvg" placeholder="Enter full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input id="teacherEmail" type="email" class="form-input noSvg" placeholder="Enter email">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Subject</label>
+                            <input id="teacherSubject" type="text" class="form-input noSvg" placeholder="Ex: Math">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Teacher Code</label>
+                            <input id="teacherCode" type="text" class="form-input noSvg"
+                                placeholder="Enter teacher code">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input id="teacherPassword" type="password" class="form-input noSvg"
+                            placeholder="Create password">
+                    </div>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+            </form>
+
+        </div>
+
+        <p class="auth-footer-text">
+            Already have an account?
+            <a href="login.html" class="link-primary">Login</a>
+        </p>
+
+    </div>
+
+    <script src="assets/js/register.js"></script>
+
+</body>
+
+</html>
